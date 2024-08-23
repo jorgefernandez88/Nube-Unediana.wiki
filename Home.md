@@ -1,7 +1,7 @@
 # Bienvenidos a la wiki de la Nube Unediana
 
 ## La razón del proyecto
-Los estudiantes UNED tienen como único medio de comunicación, interacción entre pares los grupos de WhatsApp y las redes social, creándose así una convivencia digital, si bien es cierto hay espacio presenciales facilitados por la Universidad, no son aprovechados al máximo, considerando que el perfil del estudiante UNED, en su mayoría, son personas que trabajan y tienen que atender otras responsabilidades, por lo que el paso de los estudiantes por la Universidad abarca lo meramente académico.
+Los estudiantes UNED tienen como único medio de comunicación, interacción entre pares los grupos de WhatsApp y las redes sociales, creándose así una convivencia digital, si bien es cierto hay espacio presenciales facilitados por la Universidad, no son aprovechados al máximo, considerando que el perfil del estudiante UNED, en su mayoría, son personas que trabajan y tienen que atender otras responsabilidades, por lo que el paso de los estudiantes por la Universidad abarca lo meramente académico.
 
 En este contexto los grupos de WhatsApp toman un gran protagonismo y necesidad por parte de los estudiantes, siendo esta la razón de ser del proyecto que busca facilitar el acceso y búsqueda de estos grupos.
 
