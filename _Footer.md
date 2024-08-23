@@ -1,1 +1,1 @@
-_La única manera de predecir el futuro de creándolo  _ 
+_La única manera de predecir el futuro de creándolo _
