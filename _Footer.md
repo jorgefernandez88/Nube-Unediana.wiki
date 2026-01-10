@@ -1,1 +1,1 @@
-"La única manera de predecir el futuro de creándolo"
+"La única manera de predecir el futuro es creándolo"
