@@ -1,6 +1,6 @@
 # 📜 El Camino de Nube Unediana
 
-El proyecto no nació de la noche a la mañana, sino de la necesidad de crear un espacio que pudiera ofrecer más funcionalidades, con un aspecto moderno. 
+El proyecto no nació de la noche a la mañana, surgió de la necesidad de crear con libertad un espacio que pudiera ofrecer funcionalidades relevantes para los estudiantes con un aspecto moderno. 
 ---
 
 ### 💡 La Chispa Inicial (El Origen)
