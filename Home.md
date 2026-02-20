@@ -1,7 +1,7 @@
 # ☁️ Bienvenidos a la Wiki de Nube Unediana
 
 ## 🎯  Razón de Ser
-> "La nube nace para brindar herramientas útiles para los estudiantes UNED de una forma **práctica y sencilla**, buscando que todo esté en un solo lugar y buscando la integración de nuevas funciones."
+> "La nube nace para brindar herramientas útiles a los estudiantes UNED de una forma **práctica y sencilla**, buscando que todo esté en un solo lugar y la integración de nuevas funciones."
 
 Este proyecto se sostiene sobre tres pilares fundamentales:
 * **Código abierto:** Transparencia total en el desarrollo, el código fuente de la Nube puede ser visto, revisado y auditado por cualquier persona.
@@ -13,7 +13,7 @@ Este proyecto se sostiene sobre tres pilares fundamentales:
 ## 🛠️ Testers
 Personas que han contribuido con la prueba de las  funciones e interfaz:
 * Mila Estudiante de *Diplomado de Administración de Empresas*: milawrna@gmail.com
-* Nicole morales Soto *Administración de Empresas con énfasis en Dirección Empresarial*: nicolemorales.s05@gmail.com
+* Nicole Morales Soto *Administración de Empresas con énfasis en Dirección Empresarial*: nicolemorales.s05@gmail.com
 * Fiorella Alfaro *Bachillerato Ciencias Criminológicas*: fvalfaro@uned.cr
 * Ana Karolina Mendez Lizano *Diplomado Aministración de Empresas*: kmendezl1089.km@gmail.com
 
