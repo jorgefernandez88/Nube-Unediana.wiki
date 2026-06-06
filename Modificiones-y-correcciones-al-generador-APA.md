@@ -49,7 +49,7 @@ Formato: `usuario [@usuario]. (fecha). *Texto del post* [Post]. X. URL`
 
 ---
 
-### 7.Wikipedia — formato APA 7 corregido
+### 7.Wikipedia
 **Cambios:**
 - Referencia: `Título del artículo. (Fecha exacta). En *Wikipedia*. URL`
 - Cita narrativa: `"Título del artículo" (año)`
